@@ -14010,7 +14010,7 @@ margin-top: 8px;
 /* Benefit headings */
 .blogg-content>h3:not(.title-head)+p {
     color: #5c6a7d;
-    font-size: 14px;
+    font-size: 15px;
     line-height: 1.8;
     margin-bottom: 10px;
 }
@@ -14259,7 +14259,7 @@ margin-top: 8px;
     padding: 12px 32px;
     border: 1px solid #753C94;
     color: #753C94;
-    font-size: 14px;
+    font-size: 15px;
     font-weight: 600;
     text-decoration: none;
     transition: 0.3s;
@@ -14588,7 +14588,7 @@ margin-top: 8px;
 }
 
 .contact-single-info p {
-    font-size: 14px;
+    font-size: 15px;
     color: #666;
     line-height: 1.8;
     min-height: 76px;
