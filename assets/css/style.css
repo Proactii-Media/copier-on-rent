@@ -13580,6 +13580,10 @@ ol {
         padding: 40px 0;
     }
 
+    #brand-filter {
+    padding-top: 48px;
+}
+
     .brand-area .section-title h3 {
         font-size: 23px;
     }
