@@ -13583,6 +13583,9 @@ ol {
     #brand-filter {
     padding-top: 48px;
 }
+.paddingtopcard {
+    padding-top: 30px;
+}
 
     .brand-area .section-title h3 {
         font-size: 23px;
